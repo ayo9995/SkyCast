@@ -15,7 +15,7 @@ body {
   transition: background 0.8s ease;
 }
 
-.app.clear  { background: linear-gradient(160deg, #2b7de9, #7cc4f7); }
+.app.clear  { background: linear-gradient(160deg, darkblue ); }
 .app.cloudy { background: linear-gradient(160deg, #56708a, #a3b6c8); }
 .app.rain   { background: linear-gradient(160deg, #2d3b4f, #5f748c); }
 .app.storm  { background: linear-gradient(160deg, #1d2232, #44506c); }

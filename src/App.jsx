@@ -257,7 +257,27 @@ const App = () => {
         </main>
       )}
 
-      <footer>Weather data by Open-Meteo.com</footer>
+    <footer className="footer">
+  <div className="footer-content">
+    <h3>SkyCast</h3>
+
+    <a
+      href="https://github.com/ayo9995"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="github-link"
+    >
+      <i className="bi bi-github"></i>
+      GitHub
+    </a>
+  </div>
+
+  <p>© 2026 SkyCast. All rights reserved.</p>
+  <p>Weather data provided by Open-Meteo.</p>
+  <p className="built-by">
+  Built by <strong>Aremu Shaban Ayomide</strong>
+</p>
+</footer>
     </div>
   );
 };
